@@ -1,11 +1,11 @@
 # maxxhaj.github.io
 
-MaxOS: my site, built as a tiny operating system. Boot log, draggable windows, a real terminal, a WebGL wallpaper.
+A portfolio meant to be read. One page, plain HTML and CSS, about 3 KB of JS.
 
-No framework, no build step. Edit `js/content.js` to change what it says.
+- `index.html`: every word on the site lives here
+- `css/site.css`: type, layout, light and dark
+- `js/site.js`: figures draw themselves on scroll, plus the reading-progress line and nav highlight
 
-- `index.html` desktop shell
-- `css/os.css` everything visual
-- `js/shader.js` live wallpaper (domain-warped noise)
-- `js/os.js` window manager, apps, terminal
-- deep links: `#about`, `#projects`, `#skills`, `#terminal`, `#contact`, `#<project-id>`; `?boot=0` skips the boot
+The diagrams are inline SVG, drawn by hand. With reduced motion turned on, or with no JS, everything still shows; it just doesn't animate.
+
+The older "MaxOS" desktop version is kept at tag `maxos-v1`.
