@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MaxxHaj — MaxOS</title>
+<meta name="description" content="MaxxHaj (Md Minhaj Uddin): CS at IIT Patna. Remote OSes for AI agents, world-model research, shaders.">
+<meta property="og:title" content="MaxxHaj — MaxOS">
+<meta property="og:description" content="Boot into Max's machine. Remote OSes for agents, world-model research, shaders.">
+<meta name="theme-color" content="#060708">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/os.css">
+</head>
+<body>
+<canvas id="wall" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- boot -->
+<div id="boot" aria-live="polite">
+  <pre id="bootlog"></pre>
+  <div id="bootmark" aria-hidden="true">MAXX<span>HAJ</span></div>
+  <button id="bootskip" type="button">skip ▸</button>
+</div>
+
+<!-- menubar -->
+<header id="bar">
+  <button class="bar-logo" id="menuBtn" type="button" aria-haspopup="true" aria-expanded="false"><i class="glyph"></i>MaxOS</button>
+  <span id="barApp" class="bar-app">Desktop</span>
+  <nav id="menu" class="menu" hidden>
+    <button data-open="about">About Max</button>
+    <button data-open="projects">Projects</button>
+    <button data-open="skills">Activity Monitor</button>
+    <button data-open="terminal">Terminal</button>
+    <hr>
+    <button data-action="reboot">Restart…</button>
+  </nav>
+  <span class="bar-right"><span id="barLoc">HYD</span><span id="barClock">--:--</span></span>
+</header>
+
+<!-- desktop -->
+<main id="desk">
+  <section class="hero" aria-label="Intro">
+    <p class="hero-kicker"><span class="dot"></span>online · <span id="heroWhere"></span></p>
+    <h1 class="mark" aria-label="MaxxHaj"><span class="mark-a" data-text="MAXX">MAXX</span><span class="mark-b" data-text="HAJ">HAJ</span></h1>
+    <p class="hero-line">I <span id="roll">build remote OSes for AI agents</span><span class="caret"></span></p>
+    <p class="hero-sub"><span id="heroSchool"></span></p>
+    <div class="hero-cta">
+      <button type="button" data-open="projects" class="btn btn-solid">open projects</button>
+      <button type="button" data-open="terminal" class="btn">open terminal <kbd>/</kbd></button>
+    </div>
+  </section>
+
+  <ul class="icons" aria-label="Desktop">
+    <li><button data-open="about"><span class="ico ico-txt"></span>about.txt</button></li>
+    <li><button data-open="projects"><span class="ico ico-dir"></span>projects</button></li>
+    <li><button data-open="skills"><span class="ico ico-mon"></span>skills.sys</button></li>
+    <li><button data-open="terminal"><span class="ico ico-term"></span>terminal</button></li>
+    <li><button data-open="contact"><span class="ico ico-at"></span>contact</button></li>
+  </ul>
+</main>
+
+<div id="windows"></div>
+
+<!-- dock -->
+<footer id="dock" aria-label="Dock">
+  <button data-open="about" aria-label="About"><span class="ico ico-txt"></span><em>about</em></button>
+  <button data-open="projects" aria-label="Projects"><span class="ico ico-dir"></span><em>projects</em></button>
+  <button data-open="skills" aria-label="Skills"><span class="ico ico-mon"></span><em>skills</em></button>
+  <button data-open="terminal" aria-label="Terminal"><span class="ico ico-term"></span><em>terminal</em></button>
+  <button data-open="contact" aria-label="Contact"><span class="ico ico-at"></span><em>contact</em></button>
+</footer>
+
+<noscript>
+  <div class="noscript">
+    <h1>MaxxHaj</h1>
+    <p>Md Minhaj Uddin. CS at IIT Patna, Hyderabad. Remote OSes for AI agents, world-model research, shaders.</p>
+    <p><a href="https://github.com/maxxhaj">github.com/maxxhaj</a></p>
+  </div>
+</noscript>
+
+<script src="js/content.js"></script>
+<script src="js/shader.js"></script>
+<script src="js/os.js"></script>
+</body>
+</html>
