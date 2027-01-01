@@ -3,360 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MaxxHaj · my laptop sleeps, my work doesn't</title>
-<meta name="description" content="Md Minhaj Uddin (MaxxHaj). CS at IIT Patna. I build the systems AI agents work inside, and do ML research on models that sense and decide.">
-<meta property="og:title" content="MaxxHaj">
-<meta property="og:description" content="My laptop sleeps. My work doesn't. Systems for AI agents, and ML that senses and decides.">
-<meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="icon" href="assets/favicon.svg">
+<title>Maxxhaj: my laptop sleeps, my work doesn’t</title>
+<meta name="description" content="Minhaj, CS student at IIT Patna. I write the operating system my AI agents live in, and train small models that imagine what happens next before they act.">
+<link rel="canonical" href="https://maxxhaj.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maxxhaj.github.io/">
+<meta property="og:title" content="Maxxhaj">
+<meta property="og:description" content="My laptop sleeps. My work doesn’t.">
+<meta property="og:image" content="https://maxxhaj.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The letters MAXX drawn as a red hypercar parked under a moon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1540">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anybody-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<script src="js/site.js" defer></script>
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#work">Skip to the work</a>
 
-<header class="top">
-  <a class="mark" href="#">maxxhaj</a>
-  <nav>
-    <a href="#work">work</a>
-    <a href="#direction">direction</a>
-    <a href="#now">now</a>
-    <a href="#hello">hello</a>
+<!-- midnight -->
+<header class="night hero" id="top">
+  <nav aria-label="Main">
+    <a class="home" href="#top" aria-label="Maxxhaj, back to top"><img src="assets/mark-white.svg" alt="MAXX" width="132" height="27"></a>
+    <div class="links">
+      <a href="#work">Work</a>
+      <a href="#pulls">Open source</a>
+      <a href="#now">Now</a>
+      <a href="#hello">Say hello</a>
+    </div>
   </nav>
+  <h1>My laptop sleeps. My work doesn’t.</h1>
+  <p class="lead">I’m Minhaj, a CS student at IIT Patna. I write the operating system my AI agents live in, and I train small models that imagine what happens next before they act.</p>
+  <div class="scene">
+    <svg class="moon" aria-hidden="true" viewBox="0 0 400 400"><circle cx="200" cy="200" r="196" fill="#FFE9B4"/><path d="M36,306C110,284 210,292 300,268C340,258 372,262 388,258L372,296C300,330 180,328 62,338ZM214,120C270,106 330,118 380,104L388,140C330,150 270,142 214,134Z" fill="#0F1540" opacity=".16"/></svg>
+    <img class="car" src="assets/car-night.svg" alt="The letters MAXX drawn as a red hypercar, side on" width="1900" height="386">
+  </div>
+  <div class="road" aria-hidden="true"></div>
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 </header>
 
 <main>
+<section class="night work" id="work" tabindex="-1">
+  <h2>What I build at 2am</h2>
 
-<!-- ───────────────────────── intro ───────────────────────── -->
-<section class="hero">
-  <p class="kicker">Md Minhaj Uddin · Max · CS at IIT Patna</p>
-  <h1>My laptop sleeps.<br><em>My work doesn’t.</em></h1>
-  <p class="lede">
-    My real computer is a box in the cloud where a small crew of AI agents
-    builds, reviews and ships while I’m away. I’m writing the operating system
-    they live in, in Rust. The rest of the time I do machine-learning research
-    on models that sense the world and decide what to do about it.
-  </p>
-  <p class="lede quiet">
-    This page is meant to be read, not clicked through. Five minutes, top to bottom.
-  </p>
+  <div class="panels">
+    <div class="pair">
+      <article class="left red big" id="bramble">
+        <svg role="img" aria-label="One server window feeding three smaller screens" viewBox="0 0 560 190"><path d="M34,14H300L268,176H2Z" fill="#0E0E14"/><path d="M58,46H230M52,76H190M46,106H214M40,136H130" stroke="#fff" stroke-width="9" opacity=".9"/><path d="M150,136h22" stroke="#54E6DA" stroke-width="14"/><path d="M286,86H400M330,86L356,34H410M322,86L312,146H398" stroke="#fff" stroke-width="5" fill="none"/><path d="M420,10H552L544,56H412ZM412,66H500L492,110H404ZM402,122H470L462,176H394Z" fill="#FFB45E"/></svg>
+        <div>
+          <h3><a href="https://github.com/maxxhaj/bramble">bramble</a></h3>
+          <p>A remote operating system in Rust. The server owns every terminal and agent session, and every screen is just a window onto it. Wi-Fi drops, nothing dies.</p>
+        </div>
+      </article>
+      <article class="right white" id="herd-vm">
+        <svg role="img" aria-label="Four lanes of agents running side by side" viewBox="0 0 300 190"><path d="M46,10H286L280,42H40Z" fill="#0F1540"/><path d="M38,56H210L204,88H32Z" fill="#FF2436"/><path d="M30,102H250L244,134H24Z" fill="#54E6DA"/><path d="M22,148H150L144,180H16Z" fill="#FFB45E"/></svg>
+        <div>
+          <h3>herd-vm</h3>
+          <p>The cloud box I actually live on. A crew of agents, each in its own lane, and every setting is in the repo.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="pair">
+      <article class="left teal" id="regendyna">
+        <svg role="img" aria-label="Braking shifting from motor to friction pads as speed falls" viewBox="0 0 340 170"><path d="M0,20C120,24 190,70 340,160V170H0Z" fill="#0F1540"/><path d="M150,170C210,130 280,140 340,160V170Z" fill="#FF2436"/></svg>
+        <div>
+          <h3><a href="https://github.com/maxxhaj/RegenDyna">RegenDyna</a></h3>
+          <p>When an electric car brakes, who does the work, the motor or the pads? An agent practises inside its own model of the car to find out.</p>
+        </div>
+      </article>
+      <article class="right glass wide" id="spikedistill">
+        <svg role="img" aria-label="A smooth curve turning into sparse spikes" viewBox="0 0 460 170"><path d="M4,40C80,20 130,34 190,70S300,110 456,120" fill="none" stroke="#fff" stroke-width="7"/><path d="M10,164V104M46,164V124M62,164V96M118,164V118M176,164V104M190,164V132M268,164V120M352,164V134M430,164V126" stroke="#FFB45E" stroke-width="9"/></svg>
+        <div>
+          <h3><a href="https://github.com/maxxhaj/SpikeDistill-RUL">SpikeDistill</a></h3>
+          <p>Jet engines wear out. A big network can guess how many flights are left, so I teach a tiny brain-like one to guess it too, using only spikes.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="pair">
+      <article class="left white wide" id="valleylink">
+        <svg role="img" aria-label="A road cut by a landslide, with one village left on the far side" viewBox="0 0 460 170"><path d="M10,130C90,130 110,60 190,70" fill="none" stroke="#0E0E14" stroke-width="12"/><path d="M300,96C360,110 380,50 446,46" fill="none" stroke="#0E0E14" stroke-width="12" stroke-dasharray="20 12"/><path d="M196,8L286,24L312,160L214,164Z" fill="#FFB45E"/><circle cx="18" cy="130" r="16" fill="#0F1540"/><circle cx="440" cy="46" r="16" fill="#FF2436"/></svg>
+        <div>
+          <h3><a href="https://github.com/maxxhaj/valleylink-hackathon-2026">ValleyLink</a></h3>
+          <p>After a landslide, which villages can still reach a hospital? It compares satellite radar from before and after, then checks the roads.</p>
+        </div>
+      </article>
+      <article class="right underbody small" id="postmortem">
+        <svg role="img" aria-label="Three explanations for a drop, one left standing" viewBox="0 0 300 170"><path d="M6,30L90,36L128,120L290,126" fill="none" stroke="#fff" stroke-width="7"/><path d="M180,20H290M180,50H260" stroke="#fff" stroke-width="7" opacity=".4"/><path d="M180,80H290" stroke="#54E6DA" stroke-width="13"/></svg>
+        <div>
+          <h3 id="bi"><a href="https://github.com/maxxhaj/PostMortem">PostMortem</a></h3>
+          <p>Dashboards say a number moved. This argues with the data until it knows why.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <p class="garage" id="also">Also in the garage: <a href="https://github.com/maxxhaj/dumpling">Dumpling</a>, <a href="https://github.com/maxxhaj/SpryzeX">SpryzeX</a>, <a href="https://github.com/maxxhaj/vault-scaffold">vault-scaffold</a>, and with friends, <a href="https://github.com/aayan873/Zynk">Zynk</a> and <a href="https://github.com/Saad-Manda/SkillIssue.ai">SkillIssue.ai</a>.</p>
 </section>
 
-<!-- ───────────────────────── one breath ───────────────────────── -->
-<section class="breath" aria-label="What I do, in one breath">
-  <div>
-    <h2>Systems</h2>
-    <p>Rust and Linux. The plumbing underneath agents: sessions, sandboxes, the wiring that lets them work unattended.</p>
-    <p class="refs"><a href="#herd-vm">herd-vm</a> <a href="#bramble">bramble</a></p>
-  </div>
-  <div>
-    <h2>Machine learning</h2>
-    <p>Spiking networks, reinforcement learning, satellite imagery. Models that perceive, then act.</p>
-    <p class="refs"><a href="#spikedistill">SpikeDistill</a> <a href="#regendyna">RegenDyna</a> <a href="#valleylink">ValleyLink</a></p>
-  </div>
-  <div>
-    <h2>Products</h2>
-    <p>Full-stack TypeScript and Python, usually with a team, usually against a deadline.</p>
-    <p class="refs"><a href="#bi">BusinessIntelligence.ai</a> <a href="#also">+5 more</a></p>
-  </div>
+<!-- first light -->
+<section class="statement" id="direction">
+  <h2>Most agents act first and find out later. Mine should imagine first.</h2>
+  <p>Like a driver who has run the lap in their head before the lights go out. Learn a small model of the world, rehearse inside it, and only then touch anything real. That’s why I keep coming back to world models and JEPA.</p>
 </section>
 
-<!-- ───────────────────────── work ───────────────────────── -->
-<section id="work" class="work">
-  <p class="section-label">Things I’ve built</p>
+<!-- sunrise -->
+<section class="sunrise day" id="pulls">
+  <div class="intro">
+    <h2>In other people’s engines</h2>
+    <p>Pull requests I’ve opened on projects I didn’t start. Some are in. The rest are waiting for the green light.</p>
+  </div>
+  <!-- data-pr is checked against GitHub by js/site.js; the tag below is the fallback -->
+  <ul>
+    <li data-pr="sqlfluff/sqlfluff/9669"><a href="https://github.com/sqlfluff/sqlfluff/pull/9669">sqlfluff</a><span>Stop long block comments being indented past the line limit</span><b class="merged">merged</b></li>
+    <li data-pr="shikijs/shiki/1410"><a href="https://github.com/shikijs/shiki/pull/1410">shiki</a><span>Apply the time limit when captures are tokenized again</span><b class="merged">merged</b></li>
+    <li data-pr="l0ng-ai/openidea/16113"><a href="https://github.com/l0ng-ai/openidea/pull/16113">openidea</a><span>Copy a notebook cell’s output and its errors separately</span><b class="merged">merged</b></li>
+    <li data-pr="vllm-project/vllm/79480"><a href="https://github.com/vllm-project/vllm/pull/79480">vLLM</a><span>Schedule overlapping encoder inputs together so it can’t deadlock</span><b>open</b></li>
+    <li data-pr="ray-project/ray/69668"><a href="https://github.com/ray-project/ray/pull/69668">Ray</a><span>Forward PyArrow options when reading Parquet</span><b>open</b></li>
+    <li data-pr="rclone/rclone/10738"><a href="https://github.com/rclone/rclone/pull/10738">rclone</a><span>Fix files renamed mid-upload keeping their old name</span><b>open</b></li>
+    <li data-pr="nats-io/nats-server/9101"><a href="https://github.com/nats-io/nats-server/pull/9101">NATS</a><span>Keep in-flight replies alive when account claims change</span><b>open</b></li>
+    <li data-pr="pion/dtls/1322"><a href="https://github.com/pion/dtls/pull/1322">pion/dtls</a><span>Open a new connection for a fresh hello from a known address</span><b>open</b></li>
+  </ul>
+</section>
 
-  <!-- herd-vm -->
-  <article class="piece" id="herd-vm">
-    <header>
-      <span class="num">01</span>
-      <h3>herd-vm</h3>
-      <span class="meta">private · my daily driver</span>
-    </header>
-    <p class="hook">A dev machine run by a crew of AI agents.</p>
-    <p>
-      I didn’t want my work to stop every time I closed a lid. So my actual
-      machine is a four-core ARM server, and every part of it (services,
-      dashboards, agent sessions, safety rules) is written down as code.
-      If a change isn’t in the repo, it didn’t happen.
-    </p>
-    <aside class="note">You’re probably reading the version of this page I reviewed on my phone, through that same tunnel.</aside>
-    <p>
-      Claude Code builds. Antigravity reads and cross-reviews. Each one works in
-      its own git worktree, so they run side by side without stepping on
-      each other. A single token-guarded tunnel carries every local web app to my
-      phone, which is where most of my reviewing actually happens.
-    </p>
-    <figure>
-      <svg viewBox="0 0 640 236" role="img" aria-label="Diagram: a cloud box with three agent worktrees, connected by one tunnel to a phone, while the laptop sleeps">
-        <rect class="ln draw" pathLength="1" x="20" y="30" width="360" height="170" rx="10"/>
-        <text class="lb" x="36" y="54">the box · ARM64 · always on</text>
-        <g class="lane"><rect class="fill" x="36" y="70" width="328" height="30" rx="5"/><text class="tx" x="50" y="90">worktree/a</text><text class="tx ac-t" x="210" y="90">claude · build</text></g>
-        <g class="lane"><rect class="fill" x="36" y="108" width="328" height="30" rx="5"/><text class="tx" x="50" y="128">worktree/b</text><text class="tx" x="210" y="128">agy · review</text></g>
-        <g class="lane"><rect class="fill" x="36" y="146" width="328" height="30" rx="5"/><text class="tx" x="50" y="166">worktree/c</text><text class="tx" x="210" y="166">agy · read</text></g>
-        <path class="ac dash draw" pathLength="1" d="M380 115 C 440 115, 460 120, 520 120"/>
-        <text class="lb" x="408" y="106">one tunnel</text>
-        <rect class="ln draw" pathLength="1" x="522" y="58" width="72" height="128" rx="12"/>
-        <line class="ln" x1="548" y1="70" x2="568" y2="70"/>
-        <text class="lb" x="534" y="208">my phone</text>
-        <rect class="mt" x="414" y="150" width="46" height="30" rx="3"/><path class="mt" d="M406 184 h62"/>
-        <text class="lb mt-t" x="404" y="204">laptop</text><text class="lb mt-t" x="404" y="222">asleep</text>
-      </svg>
-    </figure>
-    <p class="stack">Linux · systemd · tmux · Bash · Python</p>
-  </article>
-
-  <!-- bramble -->
-  <article class="piece" id="bramble">
-    <header>
-      <span class="num">02</span>
-      <h3>bramble</h3>
-      <span class="meta">private · in progress</span>
-    </header>
-    <p class="hook">The server holds everything. Every screen is just a window onto it.</p>
-    <p>
-      bramble is a remote operating system, all in Rust, built for the setup
-      above. <code>brambled</code> runs on the server and owns every terminal and
-      agent session, so nothing dies when my connection does.
-    </p>
-    <p>
-      <code>brambler</code>, the desktop client, draws on the GPU and renders only
-      the state the server streams down. Keystrokes are the only thing that goes
-      back up. An Android client and a four-word CLI (<code>ls</code>,
-      <code>new</code>, <code>peek</code>, <code>attach</code>) speak the same
-      protocol, so I can pick up any session from any device, mid-sentence.
-    </p>
-    <figure>
-      <svg viewBox="0 0 640 220" role="img" aria-label="Diagram: brambled server streams state down to desktop, Android and CLI clients; keys travel back up">
-        <rect class="ln draw" pathLength="1" x="226" y="20" width="196" height="78" rx="10"/>
-        <text class="lb" x="246" y="42">brambled</text>
-        <rect class="fill" x="246" y="54" width="42" height="28" rx="4"/><rect class="fill" x="296" y="54" width="42" height="28" rx="4"/><rect class="fill acf" x="346" y="54" width="62" height="28" rx="4"/>
-        <text class="tx" x="252" y="72">sh</text><text class="tx" x="302" y="72">sh</text><text class="tx inv" x="352" y="72">agent</text>
-        <path class="ac draw" pathLength="1" d="M290 98 C 250 130, 140 130, 105 160"/>
-        <path class="ac draw" pathLength="1" d="M320 98 L 320 160"/>
-        <path class="ac draw" pathLength="1" d="M350 98 C 390 130, 500 130, 535 160"/>
-        <path class="mt dash" d="M128 160 C 160 138, 250 136, 300 104"/>
-        <text class="lb ac-t" x="452" y="116">state ↓</text>
-        <text class="lb mt-t" x="150" y="116">keys ↑</text>
-        <rect class="ln draw" pathLength="1" x="40" y="162" width="130" height="40" rx="6"/><text class="tx" x="58" y="187">brambler</text>
-        <rect class="ln draw" pathLength="1" x="262" y="162" width="116" height="40" rx="6"/><text class="tx" x="282" y="187">android</text>
-        <rect class="ln draw" pathLength="1" x="470" y="162" width="130" height="40" rx="6"/><text class="tx" x="488" y="187">cli</text>
-      </svg>
-    </figure>
-    <p class="stack">Rust · GPUI · tokio · Android</p>
-  </article>
-
-  <!-- SpikeDistill -->
-  <article class="piece" id="spikedistill">
-    <header>
-      <span class="num">03</span>
-      <h3>SpikeDistill-RUL</h3>
-      <span class="meta">research · <a href="https://github.com/maxxhaj/SpikeDistill-RUL">code</a></span>
-    </header>
-    <p class="hook">Teaching a brain-like network what a bigger model already knows.</p>
-    <p>
-      Jet engines wear out, and guessing how many flights one has left is a
-      classic prediction problem (NASA’s C-MAPSS turbofan data). An
-      attention-BiLSTM is good at it, and expensive.
-    </p>
-    <p>
-      So I distil it into a recurrent <em>spiking</em> network, one that computes
-      in sparse, all-or-nothing pulses the way neurons do, which is what
-      low-power neuromorphic chips are built to run. The question I care about is
-      the trade: how much accuracy survives the move from smooth numbers to spikes.
-    </p>
-    <figure>
-      <svg viewBox="0 0 640 236" role="img" aria-label="Diagram: a smooth teacher prediction curve distilled into a sparse spike train">
-        <text class="lb" x="20" y="24">teacher · attention-BiLSTM</text>
-        <path class="ln draw thick" pathLength="1" d="M20 44 C 160 46, 260 52, 360 70 S 540 104, 620 112"/>
-        <text class="lb ac-t" x="20" y="142">student · spiking RNN</text>
-        <g class="spikes" id="spk"></g>
-        <text class="lb ac-t" x="300" y="108">↓ distil</text>
-        <line class="mt" x1="20" y1="208" x2="620" y2="208"/>
-        <text class="lb mt-t" x="470" y="230">engine cycles →</text>
-      </svg>
-    </figure>
-    <p class="stack">PyTorch · spiking neural nets · knowledge distillation</p>
-  </article>
-
-  <!-- RegenDyna -->
-  <article class="piece" id="regendyna">
-    <header>
-      <span class="num">04</span>
-      <h3>RegenDyna</h3>
-      <span class="meta">research · <a href="https://github.com/maxxhaj/RegenDyna">code</a></span>
-    </header>
-    <p class="hook">When an electric car brakes, who does the work: the motor or the pads?</p>
-    <p>
-      The motor can brake by turning motion back into battery charge. The
-      friction pads are what actually stop you. Deciding the split, moment by
-      moment, is a control problem, and RegenDyna learns it.
-    </p>
-    <p>
-      It uses Deep Dyna-Q. The agent builds its own model of the car from
-      Simulink drive-cycle data and rehearses inside that model, so it needs far
-      fewer real trials to get good. Imagine first, then act. Keep that idea in
-      mind; it comes back <a href="#direction">later</a>.
-    </p>
-    <figure>
-      <svg viewBox="0 0 640 220" role="img" aria-label="Chart: as the car slows, braking shifts from the motor (regenerative) to the friction pads">
-        <g id="regen"></g>
-        <path class="ln draw thick" pathLength="1" d="M40 40 C 200 44, 380 70, 600 104"/>
-        <text class="lb" x="44" y="26">speed</text>
-        <rect class="acf" x="40" y="196" width="12" height="10"/><text class="lb" x="58" y="205">motor · back into the battery</text>
-        <rect class="fill" x="380" y="196" width="12" height="10"/><text class="lb" x="398" y="205">friction pads</text>
-      </svg>
-    </figure>
-    <p class="stack">Deep RL · Dyna-Q · Simulink · PyTorch</p>
-  </article>
-
-  <!-- ValleyLink -->
-  <article class="piece" id="valleylink">
-    <header>
-      <span class="num">05</span>
-      <h3>ValleyLink</h3>
-      <span class="meta">hackathon · <a href="https://github.com/maxxhaj/valleylink-hackathon-2026">code</a></span>
-    </header>
-    <p class="hook">After the landslide, which villages can still be reached?</p>
-    <p>
-      Radar sees through cloud, which matters in a Himalayan monsoon. ValleyLink
-      compares Sentinel-1 radar and Sentinel-2 optical images from before and
-      after an event, finds where the ground changed, and lays that over the
-      road map as it was the day before.
-    </p>
-    <p>
-      Then it asks the question a rescuer would: which settlements had a route
-      to a town or hospital yesterday, and have none today? It answers in a
-      report, in English or Nepali, that you can question back.
-    </p>
-    <aside class="note">The official emergency maps were opened only <em>after</em> it had run. That’s the only honest way to check yourself.</aside>
-    <p>
-      On the Syapru Besi case in Nepal, I checked it afterwards against the official Copernicus
-      emergency maps. Its simple optical rule covered <strong>65.5%</strong> of
-      the mapped landslide area.
-    </p>
-    <figure>
-      <svg viewBox="0 0 640 220" role="img" aria-label="Map sketch: a change area cuts a road, leaving one village without a route to the hospital">
-        <path class="mt thick" d="M10 180 C 120 150, 200 190, 300 150 S 500 60, 630 80"/>
-        <path class="ln draw" pathLength="1" d="M80 60 L 250 110 L 400 70 L 560 120"/>
-        <path class="ln draw" pathLength="1" d="M250 110 L 230 190"/>
-        <ellipse class="hatch" cx="330" cy="92" rx="42" ry="26"/>
-        <text class="lb ac-t" x="300" y="52">ground changed</text>
-        <circle class="dot" cx="80" cy="60" r="6"/><text class="lb" x="60" y="44">hospital</text>
-        <circle class="dot" cx="230" cy="190" r="6"/><text class="lb" x="244" y="194">reachable</text>
-        <circle class="dot ac-d" cx="560" cy="120" r="6"/><circle class="ac ring draw" pathLength="1" cx="560" cy="120" r="16"/>
-        <text class="lb ac-t" x="520" y="160">cut off</text>
-      </svg>
-    </figure>
-    <p class="stack">Python · remote sensing · OpenStreetMap · multimodal LLMs</p>
-  </article>
-
-  <!-- BI -->
-  <article class="piece" id="bi">
-    <header>
-      <span class="num">06</span>
-      <h3>BusinessIntelligence.ai</h3>
-      <span class="meta">product · <a href="https://github.com/maxxhaj/PostMortem">code</a></span>
-    </header>
-    <p class="hook">Dashboards tell you a number moved. This tells you why.</p>
-    <p>
-      It watches business metrics for movement that actually matters, reconciles
-      sources that disagree with each other, and fingerprints the most likely
-      cause. Then the competing explanations are argued against the real data
-      before anything reaches a person, so what you get is a reason and not just
-      an alert. Built for the Accenture Innovation Challenge 2026.
-    </p>
-    <figure>
-      <svg viewBox="0 0 640 210" role="img" aria-label="Chart: a KPI drops; three hypotheses are tested against the data and one survives">
-        <path class="ln draw thick" pathLength="1" d="M20 60 L 90 52 L 160 64 L 230 56 L 280 60 L 310 138 L 360 146 L 420 140"/>
-        <circle class="ac ring" cx="310" cy="138" r="12"/>
-        <text class="lb ac-t" x="276" y="172">it moved</text>
-        <path class="mt dash" d="M424 140 L 452 140"/>
-        <rect class="ln" x="456" y="40" width="166" height="34" rx="6"/><text class="tx mt-t strike" x="470" y="62">hypothesis A</text>
-        <rect class="ln acs" x="456" y="88" width="166" height="34" rx="6"/><text class="tx ac-t" x="470" y="110">hypothesis B ✓</text>
-        <rect class="ln" x="456" y="136" width="166" height="34" rx="6"/><text class="tx mt-t strike" x="470" y="158">hypothesis C</text>
-      </svg>
-    </figure>
-    <p class="stack">Python · LLM agents · data pipelines</p>
-  </article>
-
-  <!-- also -->
-  <div class="also" id="also">
-    <p class="section-label">Also built</p>
-    <ul>
-      <li><span class="n">Infinito 2k26</span><span class="d">Lead architect of IIT Patna’s fest platform: API, auth, payments and registrations, in a TypeScript monorepo.</span><span class="s">Next.js · Prisma · Redis</span></li>
-      <li><a class="n" href="https://github.com/maxxhaj/Zynk">Zynk</a><span class="d">Classrooms and live meetings in one realtime app, on a mediasoup video server.</span><span class="s">React · Node · WebRTC</span></li>
-      <li><a class="n" href="https://github.com/Saad-Manda/SkillIssue.ai">SkillIssue.ai</a><span class="d">A multi-agent mock interviewer that reads the job description before it reads you.</span><span class="s">LangGraph · Redis</span></li>
-      <li><a class="n" href="https://github.com/maxxhaj/SpryzeX">SpryzeX</a><span class="d">An assembler, an emulator and a terminal IDE for an instruction set I extended.</span><span class="s">C · Go</span></li>
-      <li><a class="n" href="https://github.com/maxxhaj/vault-scaffold">vault-scaffold</a><span class="d">A Claude Code skill that interviews you, then builds your second brain in Obsidian.</span><span class="s">Claude Code · Python</span></li>
+<!-- morning -->
+<section class="morning day" id="now">
+  <div>
+    <h2>House rules</h2>
+    <ul class="rules">
+      <li>Boring tools that work beat clever ones I’ll abandon.</li>
+      <li>If it isn’t in the repo, it didn’t happen.</li>
+      <li>Agents do the typing. I do the deciding.</li>
+      <li>Small and used beats big and planned.</li>
     </ul>
   </div>
+  <div>
+    <h2>Right now</h2>
+    <dl>
+      <dt>Building</dt><dd>bramble, in Rust</dd>
+      <dt>Reading</dt><dd>JEPA and latent world models</dd>
+      <dt>Learning</dt><dd>Three.js, GLSL and Blender</dd>
+      <dt>Next</dt><dd>SDE intern at Accenture, summer 2027</dd>
+      <dt>Off track</dt><dd>Hypercars, F1, sim racing, pixel art, small games, too much Jujutsu Kaisen</dd>
+    </dl>
+  </div>
 </section>
-
-<!-- ───────────────────────── direction ───────────────────────── -->
-<section id="direction" class="prose">
-  <p class="section-label">Where this is going</p>
-  <p class="big">
-    Most AI agents today act first and find out later.
-    I want ones that <em>imagine</em> first.
-  </p>
-  <p>
-    An agent like that learns a compact model of how its world behaves,
-    rehearses inside it, and only then touches anything real. That’s what
-    world models are about, and JEPA-style latent prediction is the research
-    I keep coming back to.
-  </p>
-  <p>
-    The thread already runs through everything above. RegenDyna rehearses
-    inside a learned model of the car. SpikeDistill asks how small and sparse
-    a model can get and still be right. And herd-vm is where agents get to act
-    in a real environment, with real guardrails, every day.
-  </p>
-</section>
-
-<!-- ───────────────────────── principles ───────────────────────── -->
-<section class="principles" aria-label="How I work">
-  <p class="section-label">How I work</p>
-  <ol>
-    <li><strong>Boring tools that work</strong> beat clever ones I’ll abandon.</li>
-    <li><strong>If it isn’t in the repo,</strong> it didn’t happen.</li>
-    <li><strong>Agents do the typing.</strong> I do the deciding and the reviewing.</li>
-    <li><strong>Small and used</strong> beats big and planned.</li>
-  </ol>
-</section>
-
-<!-- ───────────────────────── now ───────────────────────── -->
-<section id="now" class="now">
-  <p class="section-label">Now · December 2026</p>
-  <dl>
-    <div><dt>Building</dt><dd>bramble, the Rust OS from above</dd></div>
-    <div><dt>Reading</dt><dd>JEPA and latent world models</dd></div>
-    <div><dt>Learning</dt><dd>Three.js, GLSL, Blender</dd></div>
-    <div><dt>Next</dt><dd>SDE intern at Accenture, summer 2027</dd></div>
-  </dl>
-  <p class="off">
-    Away from the keyboard: Blender and shaders, sim racing, pixel art, small
-    games in Godot, football, and too much Jujutsu Kaisen.
-  </p>
-</section>
-
-<!-- ───────────────────────── hello ───────────────────────── -->
-<section id="hello" class="hello">
-  <p class="section-label">Say hello</p>
-  <p class="big">If any of this sounds like something you’re building too, I’d like to hear about it.</p>
-  <a class="cta" href="https://github.com/maxxhaj">github.com/maxxhaj <span aria-hidden="true">→</span></a>
-</section>
-
 </main>
 
-<footer>
-  <span>© 2026 Md Minhaj Uddin</span>
-  <span>Hand-written HTML. No framework, no tracking, no cookies.</span>
+<footer class="day" id="hello">
+  <h2 class="huge">Morning. Say hello.</h2>
+  <p class="lead">If you’re building something like this, I’d like to hear about it.</p>
+  <div class="actions">
+    <a class="button" href="https://github.com/maxxhaj">Find me on GitHub</a>
+    <a class="plain" href="https://linkedin.com/in/minhaj0808">Connect on LinkedIn</a>
+  </div>
+  <img class="parked" src="assets/car-day.svg" alt="" width="1900" height="386" loading="lazy">
+  <div class="road" aria-hidden="true"></div>
+  <p class="fine">Md Minhaj Uddin, 2027. Hand-written HTML, no tracking, no cookies.</p>
 </footer>
-
-<script src="js/site.js" defer></script>
 </body>
 </html>
